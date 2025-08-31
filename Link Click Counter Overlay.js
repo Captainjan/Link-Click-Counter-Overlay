@@ -40,7 +40,7 @@
         font: bold 64px/1.1 system-ui, Segoe UI, Roboto, Arial, sans-serif;
         padding: 12px 18px; background: rgba(0,0,0,.65); color: #fff;
         border-radius: 18px; box-shadow: 0 8px 30px rgba(0,0,0,.4);
-        user-select: none; cursor: move; text-align: center;
+        user-select: none; cursor: move;
       }
       #lc_overlay small { display:block; font-weight:600; font-size:12px; opacity:.85; margin-top:6px }
       #lc_overlay .row { display:flex; gap:8px; margin-top:6px }
